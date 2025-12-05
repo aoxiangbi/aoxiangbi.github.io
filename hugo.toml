@@ -1,0 +1,36 @@
+baseURL = "https://aoxiangbi.github.io/"
+languageCode = "en-us"
+title = "Aoxiang Bi – Kinesiology & Sport Science Notes"
+theme = "PaperMod"
+publishDir = "docs"   
+
+buildDrafts = true
+
+[params]
+  defaultTheme = "auto"           
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+
+  [params.homeInfoParams]
+    Title = "Hi, I'm Aoxiang Bi"
+    Content = "McGill Computer Engineering student, interested in Kinesiology, Sports Tech, and Nutrition. This site is where I collect my understanding and experiments about training, health, and performance."
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "Blog"
+    url = "/posts/"
+    weight = 1
+
+  [[menu.main]]
+    identifier = "projects"
+    name = "Projects"
+    url = "/projects/"
+    weight = 2
+
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 3

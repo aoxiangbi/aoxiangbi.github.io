@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Aoxiang Bi – Kinesiology &amp; Sport Science Notes</title>
+    <link>https://aoxiangbi.github.io/</link>
+    <description>Recent content on Aoxiang Bi – Kinesiology &amp; Sport Science Notes</description>
+    <generator>Hugo -- 0.152.2</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 05 Dec 2025 12:10:00 +0000</lastBuildDate>
+    <atom:link href="https://aoxiangbi.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My Nutrition Framework as a Student Athlete</title>
+      <link>https://aoxiangbi.github.io/posts/student-athlete-nutrition-framework/</link>
+      <pubDate>Fri, 05 Dec 2025 12:10:00 +0000</pubDate>
+      <guid>https://aoxiangbi.github.io/posts/student-athlete-nutrition-framework/</guid>
+      <description>&lt;p&gt;Here I summarize how I currently think about nutrition:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;energy balance (maintenance, surplus, deficit)&lt;/li&gt;
+&lt;li&gt;protein intake and timing&lt;/li&gt;
+&lt;li&gt;carbs around training&lt;/li&gt;
+&lt;li&gt;fats and overall health&lt;/li&gt;
+&lt;li&gt;simple rules I use during exam weeks vs. training-heavy weeks&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This is based on my own experiments with body weight, performance, and recovery.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What Determines Vertical Jump? My Current Understanding</title>
+      <link>https://aoxiangbi.github.io/posts/vertical-jump-basics/</link>
+      <pubDate>Fri, 05 Dec 2025 12:00:00 +0000</pubDate>
+      <guid>https://aoxiangbi.github.io/posts/vertical-jump-basics/</guid>
+      <description>&lt;p&gt;In this note I try to summarize my current understanding of vertical jump from the perspective of:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;basic biomechanics (force, impulse, power)&lt;/li&gt;
+&lt;li&gt;muscle and tendon behavior&lt;/li&gt;
+&lt;li&gt;neural factors (rate of force development, coordination)&lt;/li&gt;
+&lt;li&gt;practical training methods&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This is not a textbook summary, but a mix of what I learned from readings, courses, and my own training experience.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
